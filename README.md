@@ -7,7 +7,7 @@
 
 This repository contains the code of a web application built with the [Streamlit](https://streamlit.io/) framework. It enables a user to first select an AI computer vision classification model from [Hugging Face](https://huggingface.co/models), upload in image, and finally analyze it discover a range of predictions + confidence scores for the image's content. Users can also view analytics for all images classified during the session.
 
-> View the deployed application here: [Image Classification App](https://image-classification-app-.streamlit.app)
+> View the deployed application here: [Image Classification App](https://image-classification-app-gumeypckbyzyaujilylzyd.streamlit.app)
 
 ## 🗂️ Table of Contents
 
