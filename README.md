@@ -41,7 +41,7 @@ It doesn't stop at a single answer - every classification is saved to your sessi
 - ⚡ **GPU acceleration** used automatically when available, with models cached so they aren't re-downloaded
 
 
-## Sample Screenshots
+## 📸 Sample Screenshots
 
 <img src="./figures/configuration.png" alt="Model selection and configuration" height="500" width="auto" />
 <br><br>
