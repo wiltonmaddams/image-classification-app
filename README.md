@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/🤗-Transformers-FFD21E)
-![License](https://img.shields.io/badge/License-Creative_Commons_4.0-green)
+![License](https://img.shields.io/badge/License-CC_Attribution_NonCommercial_4.0-green)
 
 This repository contains the code of a web application built with the [Streamlit](https://streamlit.io/) framework. It enables a user to first select an AI computer vision classification model from [Hugging Face](https://huggingface.co/models), upload in image, and finally analyze it discover a range of predictions + confidence scores for the image's content. Users can also view analytics for all images classified during the session.
 
@@ -46,9 +46,11 @@ It doesn't stop at a single answer - every classification is saved to your sessi
 <img src="./figures/configuration.png" alt="Model selection and configuration" height="500" width="auto" />
 <br><br>
 <img src="./figures/image_result.png" alt="File select and prediction result" height="auto" width="auto" />
-<br><br>
+<p><sub>Photo credit: "<a href="https://www.flickr.com/photos/rkleine/4405650393/">Golden Retriever Puppy</a>" by <a href="https://www.flickr.com/photos/rkleine/">Rob Kleine</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc/2.0/deed.en">CC BY-NC 2.0</a></sub></p>
+<br>
 <img src="./figures/image_history.png" alt="Image classification history" height="auto" width="auto" />
-<br><br>
+<p><sub>Photo credit: "<a href="https://www.flickr.com/photos/peterm7/7817109956">Edward Cosgrave Tractor Run 2012</a>" by <a href="https://www.flickr.com/photos/peterm7/">Peter Mooney</a> is licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en">CC BY-SA 2.0</a></sub></p>
+<br>
 <img src="./figures/analytics.png" alt="Results and Analytics Table" height="auto" width="auto" />
 
 ## 🚀 Installation/Usage
@@ -76,9 +78,9 @@ It doesn't stop at a single answer - every classification is saved to your sessi
 ```
 .
 ├── figures/ # Screenshots for README
-├── analysis.py
-├── components.py
-├── utils.py
+├── analysis.py # Image classification
+├── components.py # UI components
+├── utils.py # Text and image preprocessing utils
 ├── app.py # Main application
 ├── requirements.txt # Dependencies
 └── README.md # Project description
@@ -144,10 +146,10 @@ In a production web application, more sophisticated internal state management/pe
 
 ## 📄 License
 
-This project is licensed under the **Creative Commons Attribution 4.0 International** license.
+This project is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International** license.
 
 You can view the terms of that license here:
-[https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
+[https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/)
 
 
 ## 🙏 Acknowledgments
