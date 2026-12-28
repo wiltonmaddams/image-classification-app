@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/🤗-Transformers-FFD21E)
-![License](https://img.shields.io/badge/License-CC_Attribution_NonCommercial_4.0-green)
+![License](https://img.shields.io/badge/License-CC_Attribution_NonCommercial_4.0_International-green)
 
 This repository contains the code of a web application built with the [Streamlit](https://streamlit.io/) framework. It enables a user to first select an AI computer vision classification model from [Hugging Face](https://huggingface.co/models), upload in image, and finally analyze it discover a range of predictions + confidence scores for the image's content. Users can also view analytics for all images classified during the session.
 
