@@ -13,7 +13,7 @@ This repository contains the code of a web application built with the [Streamlit
 
 - [Description](#-description)
 - [Features](#-features)
-- [Sample Screenshots](#sample-screenshots)
+- [Sample Screenshots](#-sample-screenshots)
 - [Installation/Usage](#-installationusage)
 - [Technologies](#-technologies)
 - [Limitations/Shortcomings](#-limitationsshortcomings)
